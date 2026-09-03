@@ -9,8 +9,10 @@ import org.springframework.stereotype.Component;
 
 @Configuration
 public class RabbitMQConfig {
-    public static final String EXCHANGE = "participant.exchange";
-    public static final String ROUTING_KEY = "participant.service.fila.routingKey";
+    //public static final String EXCHANGE = "participant.exchange";
+    public static final String EXCHANGE = "participant.parterns.exchange";
+    //public static final String ROUTING_KEY = "participant.service.fila.routingKey";
+    public static final String ROUTING_KEY = "participant.service.partners.routingKey";
 
     @Bean
     public DirectExchange exchange() {
